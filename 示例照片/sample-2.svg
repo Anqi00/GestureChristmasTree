@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1c2333"/><stop offset="1" stop-color="#0b0e18"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.55" r="0.5">
+      <stop offset="0" stop-color="#ffe9c2" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#ffe9c2" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vig" cx="0.5" cy="0.45" r="0.75">
+      <stop offset="0.55" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.55"/>
+    </radialGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.07"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <circle cx="256" cy="300" r="220" fill="url(#glow)"/>
+  <!-- 雪人 -->
+  <circle cx="256" cy="360" r="86" fill="#fdf6e7"/>
+  <circle cx="256" cy="238" r="60" fill="#fdf6e7"/>
+  <circle cx="236" cy="228" r="7" fill="#2a2118"/>
+  <circle cx="276" cy="228" r="7" fill="#2a2118"/>
+  <path d="M256 244 L286 254 L256 262 Z" fill="#e8a955"/>
+  <g fill="#2a2118">
+    <circle cx="240" cy="272" r="4"/><circle cx="256" cy="278" r="4"/><circle cx="272" cy="272" r="4"/>
+    <circle cx="256" cy="340" r="6"/><circle cx="256" cy="378" r="6"/>
+  </g>
+  <!-- 围巾 -->
+  <path d="M204 288 Q256 316 308 288 L312 306 Q256 336 200 306 Z" fill="#c0392b"/>
+  <rect x="286" y="300" width="22" height="58" rx="8" fill="#c0392b"/>
+  <rect x="286" y="344" width="22" height="8" rx="4" fill="#e8a955"/>
+  <!-- 树枝手 -->
+  <g stroke="#8a5a33" stroke-width="7" stroke-linecap="round" fill="none">
+    <path d="M172 330 L110 296 M126 304 L118 282 M126 304 L104 306"/>
+    <path d="M340 330 L402 300 M386 306 L396 286 M386 306 L406 312"/>
+  </g>
+  <!-- 雪花 -->
+  <g fill="#fff8ea" opacity="0.9">
+    <circle cx="86" cy="96" r="4"/><circle cx="430" cy="80" r="3"/><circle cx="368" cy="150" r="4"/>
+    <circle cx="120" cy="170" r="3"/><circle cx="60" cy="250" r="4"/><circle cx="452" cy="230" r="3"/>
+    <circle cx="410" cy="440" r="4"/><circle cx="96" cy="420" r="3"/><circle cx="256" cy="70" r="3"/>
+  </g>
+  <rect width="512" height="512" fill="url(#vig)"/>
+  <rect width="512" height="512" filter="url(#grain)" opacity="0.5"/>
+</svg>

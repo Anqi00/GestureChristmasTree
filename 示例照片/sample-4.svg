@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#141c30"/><stop offset="1" stop-color="#080b16"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.45" r="0.5">
+      <stop offset="0" stop-color="#ffe9c2" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#ffe9c2" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vig" cx="0.5" cy="0.45" r="0.75">
+      <stop offset="0.55" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.55"/>
+    </radialGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.07"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <circle cx="256" cy="240" r="210" fill="url(#glow)"/>
+  <!-- 月亮（带困困表情） -->
+  <path d="M300 96 A150 150 0 1 0 300 384 A120 120 0 1 1 300 96 Z" fill="#f5d78e"/>
+  <path d="M232 210 q14 10 28 0" stroke="#b98d3f" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <path d="M226 268 q20 14 40 2" stroke="#b98d3f" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <circle cx="212" cy="248" r="10" fill="#eabf6d" opacity="0.8"/>
+  <!-- 星星 -->
+  <g fill="#fff3d6">
+    <path d="M110 110 l7 16 17 2 -13 12 4 17 -15 -9 -15 9 4 -17 -13 -12 17 -2 Z"/>
+    <path d="M400 150 l5 12 13 1 -9 9 3 13 -12 -7 -12 7 3 -13 -9 -9 13 -1 Z"/>
+    <path d="M380 330 l5 12 13 1 -9 9 3 13 -12 -7 -12 7 3 -13 -9 -9 13 -1 Z"/>
+    <path d="M130 350 l4 10 11 1 -8 8 2 11 -9 -6 -9 6 2 -11 -8 -8 11 -1 Z"/>
+  </g>
+  <g fill="#fff3d6" opacity="0.85">
+    <circle cx="170" cy="70" r="3"/><circle cx="440" cy="240" r="3"/><circle cx="70" cy="230" r="3"/>
+    <circle cx="200" cy="430" r="3"/><circle cx="330" cy="440" r="3"/><circle cx="450" cy="60" r="3"/>
+  </g>
+  <!-- Zzz -->
+  <g fill="#cdd8ef" font-family="Georgia, serif" font-style="italic">
+    <text x="330" y="120" font-size="34">z</text>
+    <text x="362" y="92" font-size="26">z</text>
+  </g>
+  <rect width="512" height="512" fill="url(#vig)"/>
+  <rect width="512" height="512" filter="url(#grain)" opacity="0.5"/>
+</svg>

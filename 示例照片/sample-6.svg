@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#12241a"/><stop offset="1" stop-color="#07110b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f5c877" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#f5c877" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vig" cx="0.5" cy="0.45" r="0.75">
+      <stop offset="0.55" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.55"/>
+    </radialGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.07"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <circle cx="256" cy="280" r="215" fill="url(#glow)"/>
+  <!-- 小树 -->
+  <path d="M256 120 L340 240 H296 L368 350 H144 L216 240 H172 Z" fill="#1f7a4d"/>
+  <path d="M256 120 L340 240 H296 L368 350 H144 L216 240 H172 Z" fill="none" stroke="#2e9e63" stroke-width="6" stroke-linejoin="round"/>
+  <rect x="238" y="350" width="36" height="46" rx="6" fill="#8a5a33"/>
+  <!-- 顶星 -->
+  <path d="M256 78 l10 22 24 3 -18 17 5 24 -21 -12 -21 12 5 -24 -18 -17 24 -3 Z" fill="#ffd27a"/>
+  <!-- 彩灯 -->
+  <g>
+    <circle cx="256" cy="180" r="8" fill="#ff6b6b"/>
+    <circle cx="216" cy="250" r="8" fill="#ffd27a"/>
+    <circle cx="300" cy="252" r="8" fill="#7fd8ff"/>
+    <circle cx="188" cy="320" r="8" fill="#ffd27a"/>
+    <circle cx="256" cy="300" r="8" fill="#ff6b6b"/>
+    <circle cx="326" cy="322" r="8" fill="#ff9ec4"/>
+  </g>
+  <!-- 雪花 -->
+  <g fill="#fff3d6" opacity="0.9">
+    <circle cx="86" cy="100" r="4"/><circle cx="430" cy="90" r="3"/><circle cx="390" cy="170" r="4"/>
+    <circle cx="110" cy="190" r="3"/><circle cx="66" cy="330" r="4"/><circle cx="448" cy="310" r="3"/>
+    <circle cx="404" cy="440" r="4"/><circle cx="100" cy="430" r="3"/><circle cx="256" cy="40" r="3"/>
+  </g>
+  <rect width="512" height="512" fill="url(#vig)"/>
+  <rect width="512" height="512" filter="url(#grain)" opacity="0.5"/>
+</svg>

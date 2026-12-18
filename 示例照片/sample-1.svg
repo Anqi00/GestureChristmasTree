@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#312013"/>
+      <stop offset="1" stop-color="#140b06"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f5c877" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#f5c877" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vig" cx="0.5" cy="0.45" r="0.75">
+      <stop offset="0.55" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.55"/>
+    </radialGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.07"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <circle cx="256" cy="270" r="210" fill="url(#glow)"/>
+  <!-- 礼物盒 -->
+  <rect x="146" y="250" width="220" height="160" rx="10" fill="#c97b3d"/>
+  <rect x="146" y="250" width="220" height="46" rx="8" fill="#e8a955"/>
+  <rect x="238" y="250" width="36" height="160" fill="#fff3d6"/>
+  <path d="M256 250 C210 250 190 214 214 196 C236 180 256 214 256 250 C256 214 276 180 298 196 C322 214 302 250 256 250 Z" fill="#f5c877"/>
+  <circle cx="256" cy="243" r="12" fill="#fff3d6"/>
+  <!-- 雪花点缀 -->
+  <g fill="#fff3d6" opacity="0.85">
+    <circle cx="90" cy="110" r="4"/><circle cx="420" cy="90" r="3"/><circle cx="360" cy="160" r="4"/>
+    <circle cx="130" cy="190" r="3"/><circle cx="70" cy="330" r="4"/><circle cx="440" cy="300" r="3"/>
+    <circle cx="390" cy="420" r="4"/><circle cx="110" cy="430" r="3"/><circle cx="256" cy="80" r="3"/>
+  </g>
+  <g stroke="#fff3d6" stroke-width="3" stroke-linecap="round" opacity="0.9">
+    <path d="M84 60 v20 M74 70 h20 M77 63 l14 14 M91 63 l-14 14"/>
+    <path d="M430 190 v16 M422 198 h16 M424 192 l12 12 M436 192 l-12 12"/>
+  </g>
+  <rect width="512" height="512" fill="url(#vig)"/>
+  <rect width="512" height="512" filter="url(#grain)" opacity="0.5"/>
+</svg>

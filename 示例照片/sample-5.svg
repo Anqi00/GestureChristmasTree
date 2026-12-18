@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#33201a"/><stop offset="1" stop-color="#160c08"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f5c877" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#f5c877" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vig" cx="0.5" cy="0.45" r="0.75">
+      <stop offset="0.55" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.55"/>
+    </radialGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.07"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <circle cx="256" cy="270" r="210" fill="url(#glow)"/>
+  <!-- 左手套 -->
+  <g transform="rotate(-12 190 280)">
+    <path d="M140 210 q0 -30 30 -30 h50 q30 0 30 30 v120 q0 26 -26 26 h-58 q-26 0 -26 -26 Z" fill="#c0392b"/>
+    <path d="M140 250 q-34 -6 -34 22 q0 26 34 22 Z" fill="#c0392b"/>
+    <rect x="136" y="352" width="112" height="34" rx="12" fill="#f3e3c3"/>
+    <path d="M168 250 l16 16 M184 250 l-16 16" stroke="#fff3d6" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="176" cy="300" r="14" fill="none" stroke="#fff3d6" stroke-width="5"/>
+    <path d="M176 282 v36 M158 300 h36 M163 287 l26 26 M189 287 l-26 26" stroke="#fff3d6" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <!-- 右手套 -->
+  <g transform="rotate(12 330 280)">
+    <path d="M280 210 q0 -30 30 -30 h50 q30 0 30 30 v120 q0 26 -26 26 h-58 q-26 0 -26 -26 Z" fill="#e8a955"/>
+    <path d="M370 250 q34 -6 34 22 q0 26 -34 22 Z" fill="#e8a955"/>
+    <rect x="276" y="352" width="112" height="34" rx="12" fill="#c0392b"/>
+    <path d="M310 268 q20 -18 40 0 q-20 22 -40 0 Z" fill="#fff3d6"/>
+    <circle cx="330" cy="310" r="6" fill="#fff3d6"/>
+  </g>
+  <!-- 雪花 -->
+  <g fill="#fff3d6" opacity="0.9">
+    <circle cx="86" cy="96" r="4"/><circle cx="430" cy="80" r="3"/><circle cx="380" cy="140" r="4"/>
+    <circle cx="110" cy="160" r="3"/><circle cx="60" cy="300" r="4"/><circle cx="452" cy="280" r="3"/>
+    <circle cx="410" cy="440" r="4"/><circle cx="96" cy="430" r="3"/><circle cx="256" cy="60" r="3"/>
+  </g>
+  <rect width="512" height="512" fill="url(#vig)"/>
+  <rect width="512" height="512" filter="url(#grain)" opacity="0.5"/>
+</svg>
