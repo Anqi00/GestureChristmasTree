@@ -6,8 +6,8 @@ A pure front-end 3D particle Christmas tree controlled by hand gestures through 
 
 ## 🌐 在线体验 / Live demo
 
-- 电脑完整版（手势控制）：`https://<你的用户名>.github.io/GestureChristmasTree/`
-- 手机礼物版（触屏划动）：`https://<你的用户名>.github.io/GestureChristmasTree/mobile.html`
+- 电脑完整版（手势控制）：`https://Anqi00.github.io/GestureChristmasTree/`
+- 手机礼物版（触屏划动）：`https://Anqi00.github.io/GestureChristmasTree/mobile.html`
 
 > 打开电脑版后点「✨ 点击进入」，再打开右上角「🖐 隔空手势」开关并允许摄像头。
 > 手势识别完全在浏览器本地运行，摄像头画面不会上传到任何服务器。
