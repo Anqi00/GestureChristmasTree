@@ -63,9 +63,10 @@ node build-mobile.js
 - [Three.js](https://threejs.org/)（MIT License）
 - [MediaPipe Hands](https://github.com/google/mediapipe)（Apache-2.0 License）
 
-## 📮 作者 / Author
+## 📮 作者 / Authors
 
-联系邮箱：520cxk1314abc@gmail.com
+- LIU ANQI（[@Anqi00](https://github.com/Anqi00)）
+- 520cxk1314abc（520cxk1314abc@gmail.com）
 
 ## 📄 License
 
